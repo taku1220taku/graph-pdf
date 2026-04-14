@@ -1,0 +1,519 @@
+{
+  "nodes": [
+    {
+      "id": "def_1_2",
+      "label": "定義1.2 (全射と単射)",
+      "node_type": "Definition",
+      "content_latex": "写像$f : X \\to Y$ に対して，任意の$y \\in Y$ に対して$f(x) = y$ となる$x \\in X$ が存在する場合，全射であるという．また，任意の$x, x' \\in X$ に対して$f(x) = f(x')$ ならば$x = x'$ となる場合，単射であるという．全射かつ単射な写像を全単射という．写像$f : X \\to Y$ が全単射であれば，$f^{-1} : Y \\to X, y \\mapsto x$ (ただし$f(x) = y$) を$f$ の逆写像と呼ぶ．",
+      "metadata": {}
+    },
+    {
+      "id": "def_1_3",
+      "label": "定義1.3 (像と原像)",
+      "node_type": "Definition",
+      "content_latex": "写像$f : X \\to Y$ および部分集合$A \\subset X$ に対して，$f(A) := \\{f(a) \\in Y \\mid a \\in A\\}$ を，集合$A$ の写像$f$ による像という．部分集合$B \\subset Y$ に対して，$f^{-1}(B) := \\{b \\in X \\mid f(b) \\in B\\}$ を，集合$B$ の写像$f$ による原像または逆像という．",
+      "metadata": {}
+    },
+    {
+      "id": "def_cartesian_product",
+      "label": "直積 (Cartesian Product)",
+      "node_type": "Definition",
+      "content_latex": "集合$X$ と集合$Y$ の直積$X \\times Y$ を，$X \\times Y := \\{(x, y) \\mid x \\in X, y \\in Y\\}$ と定義する．",
+      "metadata": {}
+    },
+    {
+      "id": "def_binary_operation",
+      "label": "算法 (Binary Operation)",
+      "node_type": "Definition",
+      "content_latex": "集合$E$ に対して，写像$\\circ: E \\times E \\to E$ を，$E$ の算法または二項演算という．$(a, b) \\in E \\times E$ に対して，$\\circ(a, b) = a \\circ b$ と記述する．",
+      "metadata": {}
+    },
+    {
+      "id": "def_1_4",
+      "label": "定義1.4 (代数系)",
+      "node_type": "Definition",
+      "content_latex": "空でない集合$E$ に対して，算法$\\circ_1, \\ldots, \\circ_m$ が定義されているとする．集合と算法の組$(E, \\circ_1, \\ldots, \\circ_m)$ を代数系という．代数系$(E, \\circ)$ の空でない部分集合$S \\subset E$ が，任意の$a, b \\in S$ に対して$a \\circ b \\in S$ を満たすとき，$S$ は演算$\\circ$ で閉じているという．",
+      "metadata": {}
+    },
+    {
+      "id": "def_1_5",
+      "label": "定義1.5 (準同型と同型)",
+      "node_type": "Definition",
+      "content_latex": "同数の算法をもつ2 つの代数系$(E, \\circ_1, \\ldots, \\circ_m)$ と$(E', \\circ'_1, \\ldots, \\circ'_m)$ において，任意の$a, b \\in E$ に対して，写像$f : E \\to E'$ が$f(a \\circ_i b) = f(a) \\circ'_i f(b)$, $i = 1, \\ldots, m$ を満たすとき，$f$ を準同型写像という．また，$f$ が全単射の準同型写像であるとき，$f$ を同型写像という．同型写像が存在する2 つの代数系は同型であるといい，$(E, \\circ_1, \\ldots, \\circ_m) \\cong (E', \\circ'_1, \\ldots, \\circ'_m)$ と表す．",
+      "metadata": {}
+    },
+    {
+      "id": "thm_1_6",
+      "label": "定理1.6 (同型写像の逆写像)",
+      "node_type": "Theorem",
+      "content_latex": "代数系$(E, \\circ_1, \\ldots, \\circ_m)$ と$(E', \\circ'_1, \\ldots, \\circ'_m)$ が同型写像$f : E \\to E'$ をもつ場合，$f$ の逆写像$f^{-1} : E' \\to E$ も同型写像となる．",
+      "metadata": {}
+    },
+    {
+      "id": "proof_thm_1_6",
+      "label": "定理1.6 の証明",
+      "node_type": "ProofStep",
+      "content_latex": "$f$ は全単射なので，その逆写像$f^{-1}$ も全単射となる．任意の$x', y' \\in E'$ に対して，$f(x) = x'$, $f(y) = y'$ を満たす$E$ の元$x, y$ が一意的に存在する．このとき，$f^{-1}(x') = x$, $f^{-1}(y') = y$ と$f$ の準同型性から$f^{-1}(x' \\circ'_i y') = f^{-1}(f(x) \\circ'_i f(y)) = f^{-1}(f(x \\circ_i y)) = x \\circ_i y = f^{-1}(x') \\circ_i f^{-1}(y')$ が成り立つ．以上より，$f^{-1}$ は準同型写像であり，全単射性から同型写像となる．",
+      "metadata": {}
+    },
+    {
+      "id": "def_relation",
+      "label": "関係 (Relation)",
+      "node_type": "Definition",
+      "content_latex": "集合$E$ の直積集合$E \\times E$ に対して，その部分集合$R \\subset E \\times E$ を，$E$ 上の関係という．$a, b \\in E$ に対して$(a, b) \\in R$ となる場合，$a \\sim_R b$ または$a \\sim b$ と書く．",
+      "metadata": {}
+    },
+    {
+      "id": "def_1_7",
+      "label": "定義1.7 (同値関係)",
+      "node_type": "Definition",
+      "content_latex": "集合$E$ 上の関係$\\sim$が以下の3 つの条件を満たすとき，同値関係という．(1) (反射法則) 任意の$a \\in E$ に対して，$a \\sim a$ が成り立つ．(2) (対称法則) 任意の$a, b \\in E$ に対して，$a \\sim b$ ならば$b \\sim a$ が成り立つ．(3) (推移法則) 任意の$a, b, c \\in E$ に対して，$a \\sim b$ かつ$b \\sim c$ ならば$a \\sim c$ が成り立つ．集合$E$ 上の同値関係$\\sim$に対して，$a \\sim b$ を満たす$a, b \\in E$ は同値であるという．また，$a \\in E$ と同値な$E$ の元全体$\\langle a\\rangle_{\\sim}:= \\{b \\in E \\mid a \\sim b\\}$ を$a$ の同値類といい，$a$ を同値類$\\langle a\\rangle_{\\sim}$ の代表元という．",
+      "metadata": {}
+    },
+    {
+      "id": "thm_1_8",
+      "label": "定理1.8 (同値類による集合E の分割)",
+      "node_type": "Theorem",
+      "content_latex": "集合$E$ の同値関係$\\sim$に関して以下が成り立つ．(1) 任意の$a \\in E$ に対して，$a \\in \\langle a\\rangle_{\\sim}$ が成り立つ．(2) $b \\in \\langle a\\rangle_{\\sim}$ ならば$\\langle a\\rangle_{\\sim} = \\langle b\\rangle_{\\sim}$ が成り立つ．(3) $a \\not\\sim b$ ならば$\\langle a\\rangle_{\\sim} \\cap \\langle b\\rangle_{\\sim} = \\emptyset$ が成り立つ．",
+      "metadata": {}
+    },
+    {
+      "id": "proof_thm_1_8",
+      "label": "定理1.8 の証明",
+      "node_type": "ProofStep",
+      "content_latex": "(1) 任意の$a \\in E$ に対して，反射法則より$a \\sim a$ であり，$a \\in \\langle a\\rangle_{\\sim}$ が成り立つ．(2) ($\\langle a\\rangle_{\\sim} \\subset \\langle b\\rangle_{\\sim}$) 任意の$a' \\in \\langle a\\rangle_{\\sim}$ に対して，$a \\sim a'$ である．仮定$b \\in \\langle a\\rangle_{\\sim}$ より，$a \\sim b$ が成り立つ．すると，対称法則と推移法則より$b \\sim a'$ となり，$a' \\in \\langle b\\rangle_{\\sim}$ が成り立つ．($\\langle a\\rangle_{\\sim} \\supset \\langle b\\rangle_{\\sim}$) 任意の$b' \\in \\langle b\\rangle_{\\sim}$ に対して，仮定$b \\in \\langle a\\rangle_{\\sim}$ より$a \\sim b'$ から，$b' \\in \\langle a\\rangle_{\\sim}$ となる．(3) $\\langle a\\rangle_{\\sim} \\cap \\langle b\\rangle_{\\sim} \\ne \\emptyset$ とすると，$x \\in \\langle a\\rangle_{\\sim} \\cap \\langle b\\rangle_{\\sim}$ となる元$x \\in E$ が存在する．このとき，$x \\in \\langle a\\rangle_{\\sim}$ より$a \\sim x$ となり，$x \\in \\langle b\\rangle_{\\sim}$ より$b \\sim x$ となり，$a \\sim b$ が成り立ち矛盾する．",
+      "metadata": {}
+    },
+    {
+      "id": "def_quotient_set",
+      "label": "商集合 (Quotient Set)",
+      "node_type": "Definition",
+      "content_latex": "集合$E$ の$\\sim$に関する同値類全体からなる集合を$E/\\sim$で表し，$\\sim$に関する$E$ の商集合という．",
+      "metadata": {}
+    },
+    {
+      "id": "def_compatibility",
+      "label": "同値関係と算法の両立",
+      "node_type": "Definition",
+      "content_latex": "集合$E$ 上の同値関係$\\sim$と$E$ の算法$\\circ$が与えられているとする．任意の$x, x', y, y' \\in E$ に対して，$x \\sim x', y \\sim y'$ ならば$x \\circ y \\sim x' \\circ y'$ が成り立つとき，関係$\\sim$と算法$\\circ$は両立するという．",
+      "metadata": {}
+    },
+    {
+      "id": "thm_1_9",
+      "label": "定理1.9 (商集合の算法)",
+      "node_type": "Theorem",
+      "content_latex": "集合$E$ 上の同値関係$\\sim$と算法$\\circ$が両立しているとする．このとき，$x$ の同値類$\\langle x\\rangle_{\\sim}$と$y$ の同値類$\\langle y\\rangle_{\\sim}$に対して，$x \\circ y$ の同値類$\\langle x \\circ y\\rangle_{\\sim}$を対応させる算法は，商集合$E/\\sim$上の算法となる．",
+      "metadata": {}
+    },
+    {
+      "id": "proof_thm_1_9",
+      "label": "定理1.9 の証明",
+      "node_type": "ProofStep",
+      "content_latex": "任意の$x' \\in \\langle x\\rangle_{\\sim}$と任意の$y' \\in \\langle y\\rangle_{\\sim}$に対して，同値関係$\\sim$と算法$\\circ$は両立しているので，$x' \\circ y' \\sim x \\circ y$ が成り立つ．よって，$x' \\circ y' \\in \\langle x \\circ y\\rangle_{\\sim}$となるため，商集合$E/\\sim$の元すなわち$E$ の同値類に含まれる代表元のとり方によらず，$E/\\sim$の算法は定義される．",
+      "metadata": {}
+    },
+    {
+      "id": "def_quotient_structure",
+      "label": "商構造 (Quotient Structure) と Well-defined",
+      "node_type": "Definition",
+      "content_latex": "商集合$E/\\sim$の元$\\langle x\\rangle_{\\sim}, \\langle y\\rangle_{\\sim}$に対する算法$\\circ$を，$\\langle x\\rangle_{\\sim} \\circ \\langle y\\rangle_{\\sim}:= \\langle x \\circ y\\rangle_{\\sim}$と定義できる．代数系$(E/\\sim, \\circ)$ を，同値関係$\\sim$による$E$ の商構造という．同値類の算法が同値類の代表元の選び方によらず定義できることを，well-defined であるという．",
+      "metadata": {}
+    },
+    {
+      "id": "thm_1_10",
+      "label": "定理1.10 (準同型写像と同値関係)",
+      "node_type": "Theorem",
+      "content_latex": "$f$ を代数系$(E, \\circ)$ から代数系$(F, \\bar{\\circ})$ への準同型写像とする．$x, y \\in E$ に対して，$f(x) = f(y)$ のとき$x \\sim y$ と定義する．このとき，$\\sim$は$E$ の算法$\\circ$と両立する同値関係となる．",
+      "metadata": {}
+    },
+    {
+      "id": "proof_thm_1_10",
+      "label": "定理1.10 の証明",
+      "node_type": "ProofStep",
+      "content_latex": "最初に，$\\sim$は同値関係であることを示す．反射法則：$f(x) = f(x)$ より$x \\sim x$ で正しい．対称法則：$x \\sim y$ ならば$f(x) = f(y)$ より，$f(y) = f(x)$ となり$y \\sim x$ で正しい．推移法則：$x \\sim y$ かつ$y \\sim z$ ならば$f(x) = f(y)$ かつ$f(y) = f(z)$ より，$f(x) = f(z)$ となり$x \\sim z$ で正しい．次に，$f$ は準同型写像より，任意の$x, y \\in E$ に対して，$f(x \\circ y) = f(x) \\bar{\\circ} f(y)$ が成り立つ．また，$x, x', y, y' \\in E$ に対して，$x \\sim x'$, $y \\sim y'$ が成り立つとすると，同値関係の定義から$f(x) = f(x')$, $f(y) = f(y')$ となる．すると，$f(x \\circ y) = f(x) \\bar{\\circ} f(y) = f(x') \\bar{\\circ} f(y') = f(x' \\circ y')$ から，$x \\circ y \\sim x' \\circ y'$ が成り立ち，同値関係$\\sim$と算法$\\circ$は両立する．",
+      "metadata": {}
+    },
+    {
+      "id": "def_equiv_rel_generated_by_homomorphism",
+      "label": "準同型写像によって生成される同値関係",
+      "node_type": "Definition",
+      "content_latex": "定理1.10 から定義される関係$\\sim$を，準同型写像$f$ によって生成される同値関係という．",
+      "metadata": {}
+    },
+    {
+      "id": "thm_1_11",
+      "label": "定理1.11 (準同型定理)",
+      "node_type": "Theorem",
+      "content_latex": "$f$ を代数系$(E, \\circ)$ から代数系$(F, \\bar{\\circ})$ への準同型写像とする．$f$ によって生成される同値関係$\\sim$による$E$ の商構造$(E/\\sim, \\circ)$ は，像$f(E) := \\{f(x) \\mid x \\in E\\}$ と同型である．",
+      "metadata": {}
+    },
+    {
+      "id": "proof_thm_1_11",
+      "label": "定理1.11 の証明",
+      "node_type": "ProofStep",
+      "content_latex": "任意の$f(x), f(y) \\in f(E)$ に対して，準同型性から$f(x)\\bar{\\circ}f(y) = f(x \\circ y) \\in f(E)$ となり，$f(E)$ の元は算法$\\bar{\\circ}$で閉じており，$(f(E), \\bar{\\circ})$ は代数系となる．また，次の写像$g : E/\\sim \\to f(E)$, $\\langle x\\rangle_{\\sim} \\mapsto f(x)$ はwell-defined である．実際，$x, y \\in E$ に対して，$x \\sim y$ ならば$f(x) = f(y)$ より，同値類$\\langle x\\rangle_{\\sim} \\in E/\\sim$の代表元$x$ のとり方によらず$g(\\langle x\\rangle_{\\sim}) = f(x)$ が定まる．以下，写像$g$ が全単射準同型写像であることを示す．(全射性) $f(E)$ の任意の元は$x \\in E$ に対して$f(x)$ と表せるが，$E = \\bigcup_{x \\in E}\\langle x\\rangle_{\\sim}$となるため，$g(\\langle x\\rangle_{\\sim}) = f(x)$ となる$\\langle x\\rangle_{\\sim} \\in E/\\sim$が存在する．(単射性) $\\langle x\\rangle_{\\sim}, \\langle y\\rangle_{\\sim} \\in E/\\sim$に対して$g(\\langle x\\rangle_{\\sim}) = g(\\langle y\\rangle_{\\sim})$ ならば，$f(x) = f(y)$ となる．同値関係$\\sim$の定義から$x \\sim y$ となるため，$\\langle x\\rangle_{\\sim} = \\langle y\\rangle_{\\sim}$が成り立つ．(準同型性) 定理1.10 から$f$ によって生成される$\\sim$と算法$\\circ$は両立するため，定理1.9 より商構造$(E/\\sim, \\circ)$ における算法は$\\langle x\\rangle_{\\sim} \\circ \\langle y\\rangle_{\\sim}= \\langle x \\circ y\\rangle_{\\sim}$を満たす．よって，写像$f$ の準同型性$f(x \\circ y) = f(x)\\bar{\\circ}f(y)$ から，以下が成り立つ．$g(\\langle x\\rangle_{\\sim} \\circ \\langle y\\rangle_{\\sim}) = g(\\langle x \\circ y\\rangle_{\\sim}) = f(x \\circ y) = f(x)\\bar{\\circ}f(y) = g(\\langle x\\rangle_{\\sim})\\bar{\\circ}g(\\langle y\\rangle_{\\sim})$．以上より，商構造$(E/\\sim, \\circ)$ は代数系$(f(E), \\bar{\\circ})$ と同型となる．",
+      "metadata": {}
+    },
+    {
+      "id": "def_associative",
+      "label": "結合的 (Associative)",
+      "node_type": "Definition",
+      "content_latex": "代数系$E$ の算法を$\\circ$とする．任意の$a, b, c \\in E$ に対して，$(a \\circ b) \\circ c = a \\circ (b \\circ c)$ が成り立つ算法$\\circ$を結合的という．",
+      "metadata": {}
+    },
+    {
+      "id": "def_commutative",
+      "label": "可換 (Commutative)",
+      "node_type": "Definition",
+      "content_latex": "任意の$a, b \\in E$ に対して，$a \\circ b = b \\circ a$ が成り立つ算法$\\circ$は可換であるという．",
+      "metadata": {}
+    },
+    {
+      "id": "def_identity_element",
+      "label": "単位元 (Identity Element)",
+      "node_type": "Definition",
+      "content_latex": "算法$\\circ$をもつ代数系$E$ において，任意の$a \\in E$ に対して，$e \\circ a = a \\circ e = a$ を満たす$e \\in E$ を，算法$\\circ$に対する単位元という．",
+      "metadata": {}
+    },
+    {
+      "id": "def_inverse_element",
+      "label": "逆元 (Inverse Element)",
+      "node_type": "Definition",
+      "content_latex": "$a, b \\in E$ に対して，$a \\circ b = b \\circ a = e$ の関係があるとき，$b$ を算法$\\circ$に関する$a$ の逆元という．同様に，$a$ は$b$ の逆元である．",
+      "metadata": {}
+    },
+    {
+      "id": "lemma_1_12",
+      "label": "補題1.12 (単位元と逆元の一意性)",
+      "node_type": "Lemma",
+      "content_latex": "$E$ 上の1 つの算法$\\circ$に対して，単位元が存在すれば一意的である．また，結合的な算法において，逆元が存在すれば一意的である．",
+      "metadata": {}
+    },
+    {
+      "id": "proof_lemma_1_12",
+      "label": "補題1.12 の証明",
+      "node_type": "ProofStep",
+      "content_latex": "$e, e'$ がともに算法$\\circ$の単位元とする．任意の$a \\in E$ に対して$e \\circ a = a \\circ e = a$ が成り立つため，$a = e'$ とすると$e \\circ e' = e' \\circ e = e'$ となる．また，$e'$ は単位元より，任意の$a \\in E$ に対して$e' \\circ a = a \\circ e' = a$ が成り立ち，$a = e$ とすると$e' \\circ e = e \\circ e' = e$ が成り立つ．よって，$e = e'$ となり，単位元は一意的である．次に，$a$ の算法$\\circ$における逆元を$b, b'$ とする．$a \\circ b = b \\circ a = e$ かつ$a \\circ b' = b' \\circ a = e$ が成り立つため，単位元と結合的な算法の定義から，$b = b \\circ e = b \\circ (a \\circ b') = (b \\circ a) \\circ b' = e \\circ b' = b'$ となり，逆元は一意的である．",
+      "metadata": {}
+    },
+    {
+      "id": "def_1_13",
+      "label": "定義1.13 (半群，モノイド，群)",
+      "node_type": "Definition",
+      "content_latex": "代数系$(E, \\circ)$ の算法$\\circ$が結合的となる場合，$(E, \\circ)$ を半群という．単位元をもつ半群をモノイドといい，すべての元が逆元をもつモノイドを群という．",
+      "metadata": {}
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "def_1_3",
+      "target_id": "def_1_2",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_binary_operation",
+      "target_id": "def_cartesian_product",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_1_4",
+      "target_id": "def_binary_operation",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_1_5",
+      "target_id": "def_1_4",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_1_5",
+      "target_id": "def_1_2",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_6",
+      "target_id": "def_1_5",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_6",
+      "target_id": "def_1_2",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_6",
+      "target_id": "thm_1_6",
+      "rel_type": "PROVES"
+    },
+    {
+      "source_id": "proof_thm_1_6",
+      "target_id": "def_1_2",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_6",
+      "target_id": "def_1_5",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_relation",
+      "target_id": "def_cartesian_product",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_1_7",
+      "target_id": "def_relation",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_8",
+      "target_id": "def_1_7",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_8",
+      "target_id": "thm_1_8",
+      "rel_type": "PROVES"
+    },
+    {
+      "source_id": "proof_thm_1_8",
+      "target_id": "def_1_7",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_quotient_set",
+      "target_id": "thm_1_8",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_quotient_set",
+      "target_id": "def_1_7",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_compatibility",
+      "target_id": "def_1_7",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_compatibility",
+      "target_id": "def_binary_operation",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_9",
+      "target_id": "def_compatibility",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_9",
+      "target_id": "def_quotient_set",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_9",
+      "target_id": "thm_1_9",
+      "rel_type": "PROVES"
+    },
+    {
+      "source_id": "proof_thm_1_9",
+      "target_id": "def_compatibility",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_9",
+      "target_id": "def_1_7",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_quotient_structure",
+      "target_id": "thm_1_9",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_quotient_structure",
+      "target_id": "def_1_4",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_10",
+      "target_id": "def_1_5",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_10",
+      "target_id": "def_1_4",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_10",
+      "target_id": "def_1_7",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_10",
+      "target_id": "def_compatibility",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_10",
+      "target_id": "thm_1_10",
+      "rel_type": "PROVES"
+    },
+    {
+      "source_id": "proof_thm_1_10",
+      "target_id": "def_1_7",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_10",
+      "target_id": "def_1_5",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_10",
+      "target_id": "def_compatibility",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_equiv_rel_generated_by_homomorphism",
+      "target_id": "thm_1_10",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_11",
+      "target_id": "def_1_5",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_11",
+      "target_id": "def_equiv_rel_generated_by_homomorphism",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_11",
+      "target_id": "def_quotient_structure",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "thm_1_11",
+      "target_id": "def_1_3",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_11",
+      "target_id": "thm_1_11",
+      "rel_type": "PROVES"
+    },
+    {
+      "source_id": "proof_thm_1_11",
+      "target_id": "def_1_5",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_11",
+      "target_id": "def_equiv_rel_generated_by_homomorphism",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_11",
+      "target_id": "def_quotient_set",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_11",
+      "target_id": "def_quotient_structure",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_11",
+      "target_id": "def_1_2",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_11",
+      "target_id": "thm_1_10",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_thm_1_11",
+      "target_id": "thm_1_9",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_associative",
+      "target_id": "def_1_4",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_commutative",
+      "target_id": "def_1_4",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_identity_element",
+      "target_id": "def_1_4",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_inverse_element",
+      "target_id": "def_identity_element",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "lemma_1_12",
+      "target_id": "def_identity_element",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "lemma_1_12",
+      "target_id": "def_inverse_element",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "lemma_1_12",
+      "target_id": "def_associative",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_lemma_1_12",
+      "target_id": "lemma_1_12",
+      "rel_type": "PROVES"
+    },
+    {
+      "source_id": "proof_lemma_1_12",
+      "target_id": "def_identity_element",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_lemma_1_12",
+      "target_id": "def_inverse_element",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "proof_lemma_1_12",
+      "target_id": "def_associative",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_1_13",
+      "target_id": "def_1_4",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_1_13",
+      "target_id": "def_associative",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_1_13",
+      "target_id": "def_identity_element",
+      "rel_type": "DEPENDS_ON"
+    },
+    {
+      "source_id": "def_1_13",
+      "target_id": "def_inverse_element",
+      "rel_type": "DEPENDS_ON"
+    }
+  ]
+}
