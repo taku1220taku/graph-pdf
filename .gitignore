@@ -20,6 +20,11 @@ backend/.env
 frontend/node_modules/
 frontend/dist/
 
+# Generated graph data
+backend/uploads/last_graph.json
+backend/uploads/graphs/*.json
+!backend/uploads/graphs/library_config.json
+
 # OS/editor files
 .DS_Store
 .idea/
